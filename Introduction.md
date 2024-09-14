@@ -22,6 +22,8 @@ Let us start with what is possibly the simplest problem in LeetCode:
 Not much can be said about the solution, e.g. in C++:
 
 ``` cpp
+#include <iostream>
+
 int main() {
     int a, b;
     std::cin >> a >> b;
