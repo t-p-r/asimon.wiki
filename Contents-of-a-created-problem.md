@@ -7,37 +7,37 @@ Consider a problem named `abc` with 50 tests (and `testdir_format` being `"test%
 ```
 src
 └── problem
-	└──	abc
-	 	├── test1			(optional)
-	 	|	├── abc.inp
-		|	└── abc.out
-		├── ...
-		├──	test50			(optional)
+	└── abc
+	    ├── test1			(optional)
+	    |	├── abc.inp
+	    |	└── abc.out
+	    ├── ...
+	    ├──	test50			(optional)
 	    |
-		├── abc.zip			(optional)
-		├──	script.json
+	    ├── abc.zip			(optional)
+	    ├──	script.json
+	    |
+	    └── resources
+		├──	testgen
+		|	├──	testgen.cpp
+		|	├── testgen-special-case.cpp
+		|	└──	...
 		|
-		└── resources
-			├──	testgen
-			|	├──	testgen.cpp
-			|	├── testgen-special-case.cpp
-			|	└──	...
-			|
-			├──	solution
-			|	├── main-correct-solution.cpp
-			|	└── other_solutions
-			|		├── another-correct-solution.cpp
-			|		├──	partial-solution.cpp
-			|		└──	...
-			|
-			├──	checker
-			|	└──	checker.cpp
-			|
-			├──	misc
-			|	├──	statement.md (optional)
-			|	└──	solution.md (optional)
-			|
-			└── config_create_problem.py
+		├──	solution
+		|	├── main-correct-solution.cpp
+		|	└── other_solutions
+		|		├── another-correct-solution.cpp
+		|		├──	partial-solution.cpp
+		|		└──	...
+		|
+		├──	checker
+		|	└──	checker.cpp
+		|
+		├──	misc
+		|	├──	statement.md (optional)
+		|	└──	solution.md (optional)
+		|
+		└── config_create_problem.py
 ```
 
 From now on, we will refer to the folders `test1`, `test2`, ..., `test50` as the *test case folders*.
