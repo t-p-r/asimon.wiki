@@ -21,7 +21,7 @@ Let us start with what is possibly the simplest problem in LeetCode:
 
 Not much can be said about the solution, e.g. in C++:
 
-```cpp
+``` cpp
 #include <iostream> // this method is older than your parents
 // import std;      // C++20; no support from major compilers
 
@@ -48,7 +48,7 @@ For this problem, generating these *test cases* is rather simple: we can write d
 
 Thus there exists a need to automate this process using *test generators*. Here is an example for this problem:
 
-```cpp
+``` cpp
 // gen.cpp
 
 #include <chrono>
@@ -91,7 +91,7 @@ Normally programs are run with *arguments*. For example, consider the infamous c
 
 Programs in C and C++ have this ability (that includes `rm`!). The arguments are accessed through the constants `argc` and `argv` declared in the `main()` function:
 
-```cpp
+``` cpp
 int main(int argc, char* argv[])
 ```
 
@@ -105,7 +105,7 @@ So, for the command `rm -rf /`, we would have:
 
 We can now use this ability to customize `lo` and `hi`:
 
-```cpp
+``` cpp
 // gen.cpp
 
 #include <chrono>
@@ -135,7 +135,7 @@ Now, we can just run the command `gen -10000 10000` to have `lo` = -10000 and `h
 
 [testlib.h]() is the de-facto official library for creating competitive programming problems. It is the prescribed method for writing test generators, validators and custom checkers. Here is a working example for this problem:
 
-```cpp
+``` cpp
 // gen.cpp
 
 #include "lib/testlib.h"
@@ -166,7 +166,7 @@ A CP problem can have many acceptable output for one single input. In that case,
 
 ASIMON supports two types of a *custom checker*: a [Python plugin]() or a [standalone C++ program using testlib](). Here is an example for this problem:
 
-```cpp
+``` cpp
 #include "lib/testlib.h"
 
 int main(int argc, char* argv[]) {
@@ -192,7 +192,7 @@ These solutions are used to verify whether our test generators or custom checker
 
 ### Wrong answer
 
-```cpp
+``` cpp
 #include <iostream>
 
 int main() {
@@ -204,7 +204,7 @@ int main() {
 
 ### Exceeds time limit
 
-```cpp
+``` cpp
 #include <iostream>
 
 int main() {
@@ -217,7 +217,7 @@ int main() {
 
 ### Runtime error
 
-```cpp
+``` cpp
 #include <iostream>
 
 int main() {
