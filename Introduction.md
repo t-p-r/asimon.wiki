@@ -22,10 +22,9 @@ Let us start with what is possibly the simplest problem in LeetCode:
 Not much can be said about the solution, e.g. in C++:
 
 ``` cpp
-#include <iostream> // this method is older than your parents
-// import std;      // C++20; no support from major compilers
+#include <iostream>
 
-int main() {        // or auto main() -> int
+int main() {
     int a, b;
     std::cin >> a >> b;
     std::cout << a + b;
