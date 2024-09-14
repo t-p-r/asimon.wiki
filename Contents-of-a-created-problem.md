@@ -18,24 +18,24 @@ src
 	    ├──	script.json
 	    |
 	    └── resources
-		├──	testgen
-		|	├──	testgen.cpp
-		|	├── testgen-special-case.cpp
+		├── testgen
+		|   ├──	testgen.cpp
+		|   ├── testgen-special-case.cpp
+		|   └──	...
+		|
+		├── solution
+		|   ├── main-correct-solution.cpp
+		|   └── other_solutions
+		|	├── another-correct-solution.cpp
+		|	├──	partial-solution.cpp
 		|	└──	...
 		|
-		├──	solution
-		|	├── main-correct-solution.cpp
-		|	└── other_solutions
-		|		├── another-correct-solution.cpp
-		|		├──	partial-solution.cpp
-		|		└──	...
+		├── checker
+		|   └──	checker.cpp
 		|
-		├──	checker
-		|	└──	checker.cpp
-		|
-		├──	misc
-		|	├──	statement.md (optional)
-		|	└──	solution.md (optional)
+		├── misc
+		|   ├──	statement.md (optional)
+		|   └──	solution.md (optional)
 		|
 		└── config_create_problem.py
 ```
