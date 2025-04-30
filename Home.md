@@ -4,11 +4,11 @@ This is the user-side documentation for ASIMON.
 
 1. [Introduction](https://github.com/t-p-r/asimon/wiki/Introduction)
 2. ASIMON's tools:
-   1. [stress.py]()
-   2. [create_problem.py]()
+   1. [stress.py]() (WIP)
+   2. [create_problem.py]() (WIP)
 3. Advanced usages:
-   1. [Writing an external checker]()
+   1. [Writing an external checker]() (WIP)
 4. Appendix:
    1. [Contents of a created problem](https://github.com/t-p-r/asimon/wiki/Contents-of-a-created-problem)
-   2. [The log directory](/t-p-r/asimon/wiki/log.md)
-   3. [testlib.h user guide](/t-p-r/asimon/wiki/testlib.md)
+   2. [The log directory](/t-p-r/asimon/wiki/log) (WIP)
+   3. [testlib.h user guide](/t-p-r/asimon/wiki/testlib) (WIP)
