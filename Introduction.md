@@ -1,4 +1,4 @@
-This article serves as an introduction to some general knowledge about creating competitive programming (CP) problems, which is needed to use ASIMON. Those who have experience using Polygon or similar platforms can skip this.
+This article serves as an introduction to some general knowledge about creating competitive programming (CP) problems, which is needed to use ASIMON. Those who have experience using [Polygon](https://polygon.codeforces.com/) or similar platforms can skip this.
 
 Let us start with what is possibly the simplest problem in LeetCode:
 
