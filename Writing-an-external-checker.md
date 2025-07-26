@@ -5,7 +5,7 @@ ASIMON supports two types of a custom checker: as a Python class or a standalone
 
 ## How to write a Python checker class
 
-A checker would look like this:
+A checker would have to be in the `/src/lib/models/checkers` folder, and look like this:
 
 ```py
 # /src/lib/models/checkers/custom_checker.py
