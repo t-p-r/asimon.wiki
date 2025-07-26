@@ -2,7 +2,7 @@ This is the user-side documentation for ASIMON.
 
 ## Contents
 
-1. [Introduction](https://github.com/t-p-r/asimon/wiki/Introduction)
+1. [Introduction](https://github.com/t-p-r/asimon/wiki/Introduction) - read this if you are new to competitive programming problem setting!
 2. ASIMON's tools:
    - [stress.py](https://github.com/t-p-r/asimon/wiki/stress.py)
    - [create_problem.py](https://github.com/t-p-r/asimon/wiki/create_problem.py)
