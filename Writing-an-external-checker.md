@@ -33,7 +33,7 @@ A few important points:
 - The `check()` function takes in the *test input*, the *true answer* and the *contestant's output* as **bytes**. This is done in order to maximize the testing pipeline's performance. Therefore, some conversions (e.g. split to lines, extract numbers, etc.) has to be done by you. Examples can be found in the [`src/lib/models/checkers` folder](https://github.com/t-p-r/asimon/tree/main/src/lib/models/checkers).
 - The `CheckerResult` class has the following data members:
     - status: see the [`ContestantExecutionStatus` enum](https://github.com/t-p-r/asimon/blob/main/src/lib/models/ces.py) for options.
-    - comment: this is used to further clarify the test's status.
+    - comment: this is used to further clarify the test's status, and will be part of the final report.
 
 ## Examples
 
