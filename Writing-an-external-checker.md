@@ -32,7 +32,7 @@ A few important points:
 - The `__str__()` function is used to access this checker class from the [top-level configuration file](https://github.com/t-p-r/asimon/blob/main/example/config/config_stress.py#L17-L23). For example, if you want to use the checker above, set `checker_type = "custom"`.
 - The `check()` function takes in the *test input*, the *true answer* and the *contestant's output* as **bytes**. This is done in order to maximize the testing pipeline's performance. Therefore, some conversions (e.g. split to lines, extract numbers, etc.) has to be done by you. Examples can be found in the [`src/lib/models/checkers` folder](https://github.com/t-p-r/asimon/tree/main/src/lib/models/checkers).
 - The `CheckerResult` class has the following data members:
-    - status: see the [ContestantExecutionStatus enum](https://github.com/t-p-r/asimon/blob/main/src/lib/models/ces.py) for options.
+    - status: see the [`ContestantExecutionStatus` enum](https://github.com/t-p-r/asimon/blob/main/src/lib/models/ces.py) for options.
     - comment: this is used to further clarify the test's status.
 
 ## Examples
