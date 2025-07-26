@@ -1,6 +1,6 @@
 1. [Introduction](https://github.com/t-p-r/asimon/wiki/Introduction)
 2. ASIMON's tools:
-   1. [stress.py]()
+   1. [stress.py](https://github.com/t-p-r/asimon/wiki/stress.py)
    2. [create_problem.py]()
 3. Advanced usages:
    1. [Writing an external checker]()
