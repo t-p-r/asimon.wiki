@@ -4,8 +4,8 @@ This is the user-side documentation for ASIMON.
 
 1. [Introduction](https://github.com/t-p-r/asimon/wiki/Introduction)
 2. ASIMON's tools:
-   1. [stress.py](https://github.com/t-p-r/asimon/wiki/stress.py) (WIP)
-   2. [create_problem.py]() (WIP)
+   1. [stress.py](https://github.com/t-p-r/asimon/wiki/stress.py)
+   2. [create_problem.py](https://github.com/t-p-r/asimon/wiki/create_problem.py)
 3. Advanced usages:
    1. [Writing an external checker]() (WIP)
 4. Appendix:
